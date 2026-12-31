@@ -1,0 +1,25 @@
+    .rcca{font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#142e40;background:#f2f5f7;max-width:1060px;
+         margin:auto;padding:clamp(12px,3.8vw,42px);font-variant-numeric:tabular-nums;--line:#dbe4e9}
+    .rcca *{box-sizing:border-box}.rcca h1,.rcca h2,.rcca p{margin:0;color:inherit;line-height:1.35}
+    .rcca h1{font-size:clamp(29px,4vw,39px);letter-spacing:-1.6px;margin:12px 0 7px;font-weight:650}
+    .rcca h2{font-size:19px;letter-spacing:-.4px;margin:0 0 7px;font-weight:650}
+    .rcca p{font-size:14px;color:#465d6c}.rcca .cap{font:600 11px/1.45 monospace;letter-spacing:1.4px;text-transform:uppercase}
+    .rcca .row{display:flex;justify-content:space-between;align-items:center;gap:12px}.rcca .top{padding-bottom:12px;border-bottom:1px solid #b8cbd5}
+    .rcca .cards,.rcca .twos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 14px}
+    .rcca .box{background:#fff;border:1px solid var(--line);border-radius:11px;padding:20px;min-width:0}
+    .rcca .amount{font-size:clamp(19px,2.4vw,28px);font-weight:650;letter-spacing:-.8px;margin:5px 0}
+    .rcca .dark{background:#103247;color:white}.rcca .dark p{color:#d2e8ee}.rcca .pending{color:#9a5007}
+    .rcca .done{color:#006656}.rcca .scroll{overflow:auto}.rcca .months{min-width:700px}
+    .rcca summary,.rcca .head{display:grid;grid-template-columns:1.1fr 2.2fr 1.5fr 1.5fr 1.5fr;gap:14px;align-items:center;text-align:right;padding:10px 6px}
+    .rcca .head{margin-top:16px;background:#edf3f5;font-weight:600;font-size:12px}
+    .rcca summary{cursor:pointer;border-bottom:1px solid var(--line);font-size:14px;list-style:none}
+    .rcca summary::-webkit-details-marker{display:none}.rcca summary:hover,.rcca details[open] summary{background:#e8f4f2}
+    .rcca summary strong:first-child,.rcca .head span:first-child,.rcca .head span:nth-child(2){text-align:left}
+    .rcca summary strong:first-child:before{content:"＋ ";color:#197866}.rcca details[open] summary strong:first-child:before{content:"− "}
+    .rcca .meter{height:11px;background:#edf1f3;border-radius:3px;display:flex;overflow:hidden}
+    .rcca .meter i{background:#097869}.rcca .meter b{background:#efa136}
+    .rcca .more{padding:14px;background:#f7fafb}.rcca table{width:100%;border-collapse:collapse;font:13px/1.46 inherit;color:inherit}
+    .rcca th,.rcca td{text-align:left;padding:7px 5px;font-size:13px;border-bottom:1px solid var(--line);white-space:nowrap}
+    .rcca th:last-child,.rcca td:last-child{text-align:right}.rcca .twos{grid-template-columns:1fr 1fr;margin-top:14px}
+    .rcca .twos p+p,.rcca .box p+p{margin-top:10px}.rcca .notes{margin:14px 0}.rcca .notes p{font-size:13px}
+    @media(max-width:720px){.rcca .cards,.rcca .twos{grid-template-columns:1fr}.rcca .box{padding:15px}.rcca .amount{font-size:25px}}

@@ -1,0 +1,6 @@
+# Remote state. Create the bucket once, with versioning and encryption, before terraform init.
+bucket       = "REPLACE-terraform-state"
+key          = "rcc-graph/prod.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

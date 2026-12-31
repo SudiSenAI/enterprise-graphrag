@@ -1,0 +1,13 @@
+# A cheaper copy for trying things out: one NAT gateway, single tasks, a small database, easy to destroy.
+
+region              = "us-east-1"
+environment         = "dev"
+api_allowed_cidrs   = ["10.0.0.0/8"]
+allow_plain_http    = true
+nat_per_az          = false
+api_min_tasks       = 1
+embedder_min_tasks  = 1
+neo4j_instance_type = "t4g.large"
+neo4j_volume_gb     = 20
+pipeline_enabled    = false
+deletion_protection = false

@@ -1,0 +1,10 @@
+# Copy to prod.tfvars and adjust. Secrets never go here: see "Secrets" in the README.
+
+region            = "us-east-1"
+environment       = "prod"
+api_allowed_cidrs = ["10.0.0.0/8"] # office or VPN range that can reach the VPC
+certificate_arn   = "arn:aws:acm:us-east-1:123456789012:certificate/REPLACE"
+alarm_emails      = ["REPLACE@example.com"]
+
+# neo4j_mode     = "aura"
+# neo4j_aura_uri = "neo4j+s://REPLACE.databases.neo4j.io"

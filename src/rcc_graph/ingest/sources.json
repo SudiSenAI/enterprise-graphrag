@@ -1,0 +1,96 @@
+{
+  "_comment": "Book numbers are part of every evidence locator (B01.T003.R7) and select the adapter. Append new books; never renumber.",
+  "ingest_order": [
+    5,
+    4,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "books": {
+    "1": {
+      "name": "DIT Live Webinars - Reporting 2026",
+      "spreadsheet_id": "1yFzzUoi-3cNT9Qm7CkH7WBQXZKhxCIXhrHEZmO8h7l8"
+    },
+    "2": {
+      "name": "cta-link-audit",
+      "spreadsheet_id": "1cia39owHAtxTOxRU5vCHwmZPRxKbnEfJFW3VeXHBc40"
+    },
+    "3": {
+      "name": "Aurora planning",
+      "spreadsheet_id": "1fUtKN3CK2Odp8pbhp5geIXFYemEKJaL2"
+    },
+    "4": {
+      "name": "Broadcast Matrix",
+      "spreadsheet_id": "1Jz1aqKv9d37oeJEK0a7l3ptsQY5dXUgMN1F36hKSQKw"
+    },
+    "5": {
+      "name": "2026 Webinar Tracking",
+      "spreadsheet_id": "1diGj0-ng7hxDfNPMuenbUo_soqonu-9gt3fslWgv4mM"
+    },
+    "6": {
+      "name": "Wisepub Webinar Rooms",
+      "spreadsheet_id": "1cdnG9Y16gv6M4p0hDl2CIx3zzEwCBP9_SCRhgLgnhzA"
+    },
+    "7": {
+      "name": "Presentation Schedule",
+      "spreadsheet_id": "1WZ9vaBL8nkEdXD40Ye3Hz7OVLBE96UIuNk8vUbtIiIo"
+    },
+    "8": {
+      "name": "Live Webinar External KPIs - DIT",
+      "spreadsheet_id": "1vveJfo3m1b6wMk_1wSeVjRq96jZyeJJ9yUYlf7fwabE"
+    },
+    "9": {
+      "name": "Push Stats",
+      "spreadsheet_id": "13lABWaZk6sBOtkHTCXYzvTwFy4jCocAe2x7sdkKcrsY"
+    },
+    "10": {
+      "name": "Email Monetization Schedule",
+      "spreadsheet_id": "137j-rqYGD9lW_pv4s-tQGXHeteaHzHbwK0I3q5IBaZw"
+    },
+    "11": {
+      "name": "Live Fulfillment Webinars",
+      "spreadsheet_id": "1tp4KUyCW3b6nANmmZxF41Yx71RMAa5MGM119r9jFC9Y"
+    },
+    "12": {
+      "name": "AWS maintenance DB list",
+      "spreadsheet_id": "1HSC_wdlLXUm8qbUQPRoqUIWsAfpV8pYFjb5QTRsYcmE"
+    },
+    "13": {
+      "name": "STT News",
+      "spreadsheet_id": "1nA500ZIEWBJNy1gurH4Y5lOPMcV56lFDxD1VixicsUE"
+    },
+    "14": {
+      "name": "LIVE Challenge / MP Master SMS",
+      "spreadsheet_id": "1Jsk2SCb9BIMF3nfbT1pHPVeAggbUAZ3Kx0pZ-VZX1wk"
+    },
+    "15": {
+      "name": "DIT LIVE MASTER KPIs",
+      "spreadsheet_id": "178mRLka8YcqSRwSIb2rlRHWYxNHFLG_l8UaFJ_QyAWs"
+    },
+    "16": {
+      "name": "October Webinar Audience Targeting",
+      "spreadsheet_id": "1ivWR9KUnSUd2_vF2EA_Qt0NSVaee4-zDE07WKopvxSc"
+    },
+    "17": {
+      "name": "Timothy Sykes Master Tracker",
+      "spreadsheet_id": "1yVb-Qbu-nFoULELa6YZ7dMxlSad5gqgGhpXOueHTCxU"
+    }
+  },
+  "known_gids": {
+    "1/Recurly Data": 772775551,
+    "1/Breakdown Sales": 1519826170
+  }
+}

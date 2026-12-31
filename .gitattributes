@@ -1,0 +1,3 @@
+# Keep LF everywhere: CRLF breaks shell scripts and the byte-exact audit report on Windows checkouts.
+* text=auto eol=lf
+uv.lock linguist-generated=true

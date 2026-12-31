@@ -1,0 +1,74 @@
+# Local stack. Secrets come from .env (create it with: python scripts/create_env.py).
+#
+#   docker compose up -d --build                      start Neo4j, embedder and API
+#   docker compose run --rm -v "<path to zip>:/seed.zip:ro" pipeline seed /seed.zip
+#   docker compose run --rm pipeline run              build from the live Google Sheets
+
+name: rcc-graph
+
+x-common: &common
+  env_file: .env
+  environment: &environment
+    RCC_NEO4J_URI: bolt://neo4j:7687
+    RCC_OBJECT_STORE: file:///data
+    RCC_EMBEDDER_URL: http://embedder:8001
+  volumes:
+    - data:/data
+  read_only: true
+  tmpfs: /tmp
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  restart: unless-stopped
+
+services:
+  neo4j:
+    image: neo4j:5.26.31-community
+    environment:
+      NEO4J_AUTH: neo4j/${RCC_NEO4J_PASSWORD:?Create .env first with python scripts/create_env.py}
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1g
+      NEO4J_server_memory_pagecache_size: 512m
+      NEO4J_dbms_usage__report_enabled: "false"
+    ports: # loopback only; Neo4j Browser is at http://localhost:7474
+      - 127.0.0.1:7474:7474
+      - 127.0.0.1:7687:7687
+    volumes:
+      - neo4j:/data
+    healthcheck:
+      test: [CMD-SHELL, 'cypher-shell -u neo4j -p "$${NEO4J_AUTH#neo4j/}" "RETURN 1" >/dev/null']
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 30s
+    restart: unless-stopped
+
+  embedder:
+    <<: *common
+    image: rcc-graph/ml
+    build: { context: ., target: ml }
+
+  api:
+    <<: *common
+    image: rcc-graph/app
+    build: { context: ., target: app }
+    ports:
+      - 127.0.0.1:8000:8000
+    depends_on:
+      neo4j: { condition: service_healthy }
+      embedder: { condition: service_healthy }
+
+  # One-off jobs. Not started by "up".
+  pipeline:
+    <<: *common
+    image: rcc-graph/ml
+    build: { context: ., target: ml }
+    profiles: [jobs]
+    entrypoint: [rcc]
+    restart: "no"
+    healthcheck: { disable: true }
+    depends_on:
+      neo4j: { condition: service_healthy }
+
+volumes:
+  data:
+  neo4j:

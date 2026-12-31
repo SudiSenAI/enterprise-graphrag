@@ -1,0 +1,76 @@
+#!/bin/bash
+# Prepares the data volume and TLS key once, then hands Neo4j to systemd. Safe to run again.
+set -euo pipefail
+
+dnf install -y docker openssl
+
+# --- data volume: formatted only when it is blank ---
+device="/dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_$(echo '${volume_id}' | tr -d '-')"
+for _ in $(seq 60); do [ -e "$device" ] && break; sleep 5; done
+blkid "$device" >/dev/null || mkfs.xfs "$device"
+mkdir -p /srv/neo4j
+grep -q ' /srv/neo4j ' /etc/fstab || echo "$device /srv/neo4j xfs defaults,nofail 0 2" >> /etc/fstab
+mountpoint -q /srv/neo4j || mount /srv/neo4j
+
+# --- self-signed certificate for bolt+ssc ---
+tls=/srv/neo4j/ssl/bolt
+if [ ! -f "$tls/private.key" ]; then
+  mkdir -p "$tls/trusted" "$tls/revoked"
+  openssl req -x509 -newkey rsa:3072 -nodes -days 3650 -subj "/CN=${neo4j_hostname}" \
+    -keyout "$tls/private.key" -out "$tls/public.crt"
+fi
+mkdir -p /srv/neo4j/data
+chown -R 7474:7474 /srv/neo4j/data /srv/neo4j/ssl
+chmod 600 "$tls/private.key"
+
+# --- start script: a quarter of memory for the heap, half for the page cache ---
+cat > /usr/local/bin/start-neo4j <<'SCRIPT'
+#!/bin/bash
+set -euo pipefail
+total_mb=$(awk '/MemTotal/ {print int($2 / 1024)}' /proc/meminfo)
+umask 077
+password=$(aws secretsmanager get-secret-value --region '${region}' --secret-id '${secret_arn}' \
+  --query SecretString --output text)
+printf 'NEO4J_AUTH=neo4j/%s\n' "$password" > /run/neo4j.env
+unset password
+exec docker run --rm --name neo4j --env-file /run/neo4j.env \
+  --publish 7687:7687 --volume /srv/neo4j/data:/data --volume /srv/neo4j/ssl:/ssl \
+  --ulimit nofile=60000:60000 --stop-timeout 120 \
+  --log-driver awslogs --log-opt awslogs-region='${region}' --log-opt awslogs-group='${log_group}' \
+  --log-opt awslogs-stream=neo4j \
+  --env NEO4J_server_memory_heap_initial__size="$((total_mb / 4))m" \
+  --env NEO4J_server_memory_heap_max__size="$((total_mb / 4))m" \
+  --env NEO4J_server_memory_pagecache_size="$((total_mb / 2))m" \
+  --env NEO4J_server_http_enabled=false \
+  --env NEO4J_server_bolt_tls__level=REQUIRED \
+  --env NEO4J_dbms_ssl_policy_bolt_enabled=true \
+  --env NEO4J_dbms_ssl_policy_bolt_base__directory=/ssl/bolt \
+  --env NEO4J_dbms_ssl_policy_bolt_private__key=private.key \
+  --env NEO4J_dbms_ssl_policy_bolt_public__certificate=public.crt \
+  --env NEO4J_dbms_ssl_policy_bolt_client__auth=NONE \
+  --env NEO4J_dbms_usage__report_enabled=false \
+  '${neo4j_image}'
+SCRIPT
+chmod 755 /usr/local/bin/start-neo4j
+
+cat > /etc/systemd/system/neo4j.service <<'UNIT'
+[Unit]
+Description=Neo4j
+After=docker.service network-online.target srv-neo4j.mount
+Requires=docker.service srv-neo4j.mount
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+ExecStartPre=-/usr/bin/docker rm --force neo4j
+ExecStart=/usr/local/bin/start-neo4j
+ExecStop=/usr/bin/docker stop --time 120 neo4j
+Restart=always
+RestartSec=10
+TimeoutStopSec=150
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+systemctl daemon-reload
+systemctl enable --now docker neo4j

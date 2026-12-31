@@ -1,0 +1,12 @@
+variable "name" { type = string }
+variable "region" { type = string }
+variable "kms_key_arn" { type = string }
+variable "alarm_emails" { type = list(string) }
+variable "alb_arn_suffix" { type = string }
+variable "target_group_suffix" { type = string }
+variable "cluster_name" { type = string }
+variable "service_names" { type = list(string) }
+variable "api_min_tasks" { type = number }
+variable "state_machine_arn" { type = string }
+variable "pipeline_enabled" { type = bool }
+variable "log_group_names" { type = map(string) }

@@ -1,0 +1,523 @@
+{
+ "What is the total revenue from DIT, between January and March?": {
+  "route": "calc",
+  "args": {
+   "metric": "monthly_revenue",
+   "as_of": "2026-03-31",
+   "product": "DIT",
+   "start_month": 1,
+   "end_month": 3
+  }
+ },
+ "Show YTD ROI and YTD revenue growth for DIT.": {
+  "route": "calc",
+  "args": {
+   "metric": "ytd_return",
+   "as_of": "2026-03-31",
+   "product": "DIT",
+   "start_month": 1,
+   "end_month": null
+  }
+ },
+ "What is revenue for all products in Q1?": {
+  "route": "calc",
+  "args": {
+   "metric": "monthly_revenue",
+   "as_of": "2026-03-31",
+   "product": "ALL",
+   "start_month": 1,
+   "end_month": 3
+  }
+ },
+ "revenue for ZDM ytd": {
+  "route": "calc",
+  "args": {
+   "metric": "ytd_revenue",
+   "as_of": "2026-03-31",
+   "product": "ZDM",
+   "start_month": 1,
+   "end_month": null
+  }
+ },
+ "Daily Income Trader revenue for February": {
+  "route": "calc",
+  "args": {
+   "metric": "monthly_revenue",
+   "as_of": "2026-03-31",
+   "product": "DIT",
+   "start_month": 2,
+   "end_month": 2
+  }
+ },
+ "ytd revenue for DIT through 2026-02-10": {
+  "route": "calc",
+  "args": {
+   "metric": "ytd_revenue",
+   "as_of": "2026-02-10",
+   "product": "DIT",
+   "start_month": 1,
+   "end_month": null
+  }
+ },
+ "How much did JKT earn in January?": {
+  "route": "calc",
+  "args": {
+   "metric": "monthly_revenue",
+   "as_of": "2026-03-31",
+   "product": "JKT",
+   "start_month": 1,
+   "end_month": 1
+  }
+ },
+ "What was the net revenue for DIT in January?": {
+  "route": "note",
+  "args": {
+   "note": "This calculator covers webinar gross, YTD ROI and YoY gross growth. That metric needs a separate source mapping."
+  }
+ },
+ "Revenue for DIT in 2025 and 2026": {
+  "route": "note",
+  "args": {
+   "note": "Choose a single calendar year per query. YTD return handles its prior-year comparison."
+  }
+ },
+ "Revenue for DIT in 2028": {
+  "route": "note",
+  "args": {
+   "note": "That period is later than the selected data cut."
+  }
+ },
+ "Revenue for DIT from March to January": {
+  "route": "note",
+  "args": {
+   "note": "Choose a single calendar year per query. YTD return handles its prior-year comparison."
+  }
+ },
+ "What is the revenue for widget sales": {
+  "route": "note",
+  "args": {
+   "note": "Unrecognized product. Use its exact graph code or call calculator.invoke with product='ALL'."
+  }
+ },
+ "What is Kira Stone responsible for?": {
+  "route": "path",
+  "args": {
+   "pattern": "roles",
+   "product": "",
+   "person": "Kira Stone",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who has the moderator duties?": {
+  "route": "path",
+  "args": {
+   "pattern": "moderators",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who moderated DIT webinars in January?": {
+  "route": "path",
+  "args": {
+   "pattern": "moderators",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "2026-01-01",
+   "end": "2026-01-31"
+  }
+ },
+ "Which moderators worked with which host?": {
+  "route": "path",
+  "args": {
+   "pattern": "staff_and_host",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who wrote DIT copy": {
+  "route": "path",
+  "args": {
+   "pattern": "copies",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who wrote decks for webinars?": {
+  "route": "path",
+  "args": {
+   "pattern": "decks",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which sales rep sold DIT in January?": {
+  "route": "path",
+  "args": {
+   "pattern": "sales",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "2026-01-01",
+   "end": "2026-01-31"
+  }
+ },
+ "Which seller was credited with DIT revenue by month": {
+  "route": "path",
+  "args": {
+   "pattern": "reported",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who presented DIT webinars in January 2026?": {
+  "route": "path",
+  "args": {
+   "pattern": "presenters",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "2026-01-01",
+   "end": "2026-01-31"
+  }
+ },
+ "Who are the database developers?": {
+  "route": "path",
+  "args": {
+   "pattern": "developers",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which mentors do DIT fulfillment": {
+  "route": "path",
+  "args": {
+   "pattern": "fulfillment",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Kira Stone and DIT": {
+  "route": "between",
+  "args": {
+   "left": "Kira Stone",
+   "right": "DIT",
+   "domain": "Company"
+  }
+ },
+ "Tell me about Nora Vale": {
+  "route": "path",
+  "args": {
+   "pattern": "roles",
+   "product": "",
+   "person": "Nora Vale",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who manages DIT email campaigns": {
+  "route": "path",
+  "args": {
+   "pattern": "Emailmanager",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who broadcast push campaigns?": {
+  "route": "path",
+  "args": {
+   "pattern": "Pushbroadcast",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which staff worked on SMS?": {
+  "route": "path",
+  "args": {
+   "pattern": "SMSteam",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which audiences do SMS campaigns target?": {
+  "route": "path",
+  "args": {
+   "pattern": "SMSaudience",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which lists were suppressed for DIT email": {
+  "route": "path",
+  "args": {
+   "pattern": "Emailexcluded",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "DIT email campaigns in 2026": {
+  "route": "path",
+  "args": {
+   "pattern": "Emailall",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "2026-01-01",
+   "end": "2026-12-31"
+  }
+ },
+ "Which SMS mention a DIT webinar session?": {
+  "route": "path",
+  "args": {
+   "pattern": "sms_session",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which SMS campaigns mention DIT webinars credited to sales reps?": {
+  "route": "path",
+  "args": {
+   "pattern": "sms_sales",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which products pitch to which target?": {
+  "route": "path",
+  "args": {
+   "pattern": "targets",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Who owns the DIT journey": {
+  "route": "path",
+  "args": {
+   "pattern": "journeys",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "journey automation projects": {
+  "route": "path",
+  "args": {
+   "pattern": "journey_projects",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which DIT rooms use which funnels?": {
+  "route": "path",
+  "args": {
+   "pattern": "rooms",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which landing page does DIT use": {
+  "route": "path",
+  "args": {
+   "pattern": "pages",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which customers purchased DIT through a webinar and who was the presenter?": {
+  "route": "path",
+  "args": {
+   "pattern": "customers",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which customers bought DIT": {
+  "route": "path",
+  "args": {
+   "pattern": "buyers",
+   "product": "DIT",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which plans did customers purchase?": {
+  "route": "path",
+  "args": {
+   "pattern": "plans",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "What features were requested?": {
+  "route": "path",
+  "args": {
+   "pattern": "features",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "What changed in the changelog?": {
+  "route": "path",
+  "args": {
+   "pattern": "changes",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which articles cover tickers?": {
+  "route": "path",
+  "args": {
+   "pattern": "articles",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "What does the PDF document say?": {
+  "route": "path",
+  "args": {
+   "pattern": "documents",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which document says who is responsible?": {
+  "route": "path",
+  "args": {
+   "pattern": "pdf_roles",
+   "product": "",
+   "person": "",
+   "domain": "Company",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which departments are affected by Aurora risk flags?": {
+  "route": "path",
+  "args": {
+   "pattern": "risk",
+   "product": "",
+   "person": "",
+   "domain": "Aurora",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Aurora priority issues": {
+  "route": "path",
+  "args": {
+   "pattern": "issues",
+   "product": "",
+   "person": "",
+   "domain": "Aurora",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Which plants are in Aurora?": {
+  "route": "path",
+  "args": {
+   "pattern": "plants",
+   "product": "",
+   "person": "",
+   "domain": "Aurora",
+   "start": "",
+   "end": ""
+  }
+ },
+ "Show the manufacturing KPIs": {
+  "route": "path",
+  "args": {
+   "pattern": "kpis",
+   "product": "",
+   "person": "",
+   "domain": "Aurora",
+   "start": "",
+   "end": ""
+  }
+ },
+ "cart abandonment": {
+  "route": "search",
+  "args": {
+   "domain": "Company"
+  }
+ }
+}

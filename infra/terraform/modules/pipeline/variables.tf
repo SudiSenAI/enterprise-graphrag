@@ -1,0 +1,17 @@
+variable "name" { type = string }
+variable "region" { type = string }
+variable "vpc_id" { type = string }
+variable "private_subnet_ids" { type = list(string) }
+variable "app_image" { type = string }
+variable "ml_image" { type = string }
+variable "environment" { type = map(string) }
+variable "bucket_name" { type = string }
+variable "bucket_arn" { type = string }
+variable "kms_key_arn" { type = string }
+variable "secret_arns" { type = map(string) }
+variable "log_group_names" { type = map(string) }
+variable "log_group_arns" { type = map(string) }
+variable "schedule" { type = string }
+variable "schedule_timezone" { type = string }
+variable "schedule_enabled" { type = bool }
+variable "alarm_topic_arn" { type = string }

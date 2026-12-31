@@ -1,0 +1,1138 @@
+{
+ "labels": [
+  "Article",
+  "Audience",
+  "Brand",
+  "BusinessUnit",
+  "CampaignLabel",
+  "Capability",
+  "Change",
+  "Channel",
+  "Control",
+  "Creative",
+  "Customer",
+  "DatabaseAsset",
+  "Dataset",
+  "Department",
+  "Document",
+  "EmailCampaign",
+  "Employee",
+  "FeatureRequest",
+  "Fulfillment",
+  "Funnel",
+  "Issue",
+  "Journey",
+  "KPI",
+  "Month",
+  "MonthlyRevenue",
+  "Offer",
+  "Page",
+  "Performance",
+  "Plan",
+  "Plant",
+  "Position",
+  "Presenter",
+  "Priority",
+  "Product",
+  "ProductMetric",
+  "Project",
+  "PushCampaign",
+  "Region",
+  "ReportedRevenue",
+  "Responsibility",
+  "Risk",
+  "Room",
+  "SMSCampaign",
+  "Sale",
+  "Scenario",
+  "SourceBlock",
+  "Spend",
+  "Targeting",
+  "Ticker",
+  "Tool",
+  "Topic",
+  "Webinar",
+  "Workbook",
+  "Worksheet"
+ ],
+ "relations": {
+  "INCLUDES": [
+   [
+    "Dataset",
+    "Workbook"
+   ]
+  ],
+  "HAS_TAB": [
+   [
+    "Workbook",
+    "Worksheet"
+   ]
+  ],
+  "HAS_BLOCK": [
+   [
+    "Document",
+    "SourceBlock"
+   ],
+   [
+    "Worksheet",
+    "SourceBlock"
+   ]
+  ],
+  "CONTAINS": [
+   [
+    "Worksheet",
+    "Article"
+   ],
+   [
+    "Worksheet",
+    "Audience"
+   ],
+   [
+    "Worksheet",
+    "Change"
+   ],
+   [
+    "Worksheet",
+    "Creative"
+   ],
+   [
+    "Worksheet",
+    "DatabaseAsset"
+   ],
+   [
+    "Worksheet",
+    "Document"
+   ],
+   [
+    "Worksheet",
+    "EmailCampaign"
+   ],
+   [
+    "Worksheet",
+    "FeatureRequest"
+   ],
+   [
+    "Worksheet",
+    "Fulfillment"
+   ],
+   [
+    "Worksheet",
+    "Journey"
+   ],
+   [
+    "Worksheet",
+    "KPI"
+   ],
+   [
+    "Worksheet",
+    "Offer"
+   ],
+   [
+    "Worksheet",
+    "Page"
+   ],
+   [
+    "Worksheet",
+    "Performance"
+   ],
+   [
+    "Worksheet",
+    "Plant"
+   ],
+   [
+    "Worksheet",
+    "Priority"
+   ],
+   [
+    "Worksheet",
+    "Product"
+   ],
+   [
+    "Worksheet",
+    "ProductMetric"
+   ],
+   [
+    "Worksheet",
+    "Project"
+   ],
+   [
+    "Worksheet",
+    "PushCampaign"
+   ],
+   [
+    "Worksheet",
+    "Region"
+   ],
+   [
+    "Worksheet",
+    "ReportedRevenue"
+   ],
+   [
+    "Worksheet",
+    "Risk"
+   ],
+   [
+    "Worksheet",
+    "Room"
+   ],
+   [
+    "Worksheet",
+    "SMSCampaign"
+   ],
+   [
+    "Worksheet",
+    "Sale"
+   ],
+   [
+    "Worksheet",
+    "Scenario"
+   ],
+   [
+    "Worksheet",
+    "Spend"
+   ],
+   [
+    "Worksheet",
+    "Targeting"
+   ],
+   [
+    "Worksheet",
+    "Webinar"
+   ]
+  ],
+  "RESPONSIBLE_FOR": [
+   [
+    "Employee",
+    "Responsibility"
+   ]
+  ],
+  "MANAGES": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "BROADCASTS": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "WRITES_COPY_FOR": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "MODERATES": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "SELLS": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "SUPPORTS": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "OWNS": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "WRITES_DECK_FOR": [
+   [
+    "Employee",
+    "Creative"
+   ],
+   [
+    "Employee",
+    "DatabaseAsset"
+   ],
+   [
+    "Employee",
+    "EmailCampaign"
+   ],
+   [
+    "Employee",
+    "Fulfillment"
+   ],
+   [
+    "Employee",
+    "Journey"
+   ],
+   [
+    "Employee",
+    "Product"
+   ],
+   [
+    "Employee",
+    "Project"
+   ],
+   [
+    "Employee",
+    "PushCampaign"
+   ],
+   [
+    "Employee",
+    "SMSCampaign"
+   ],
+   [
+    "Employee",
+    "Sale"
+   ],
+   [
+    "Employee",
+    "Webinar"
+   ]
+  ],
+  "SCHEDULED_FOR": [
+   [
+    "Presenter",
+    "Webinar"
+   ]
+  ],
+  "REPORTED_FOR": [
+   [
+    "Presenter",
+    "Webinar"
+   ]
+  ],
+  "HOST_LISTED_FOR": [
+   [
+    "Presenter",
+    "Webinar"
+   ]
+  ],
+  "MENTORS": [
+   [
+    "Presenter",
+    "Fulfillment"
+   ]
+  ],
+  "FEATURED_IN": [
+   [
+    "Presenter",
+    "EmailCampaign"
+   ],
+   [
+    "Presenter",
+    "PushCampaign"
+   ],
+   [
+    "Presenter",
+    "SMSCampaign"
+   ]
+  ],
+  "BELONGS_TO": [
+   [
+    "Product",
+    "Brand"
+   ],
+   [
+    "Product",
+    "BusinessUnit"
+   ]
+  ],
+  "HAS_OFFER": [
+   [
+    "Product",
+    "Offer"
+   ]
+  ],
+  "HAS_ROOM": [
+   [
+    "Product",
+    "Room"
+   ]
+  ],
+  "USES_FUNNEL": [
+   [
+    "Room",
+    "Funnel"
+   ]
+  ],
+  "USES_PAGE": [
+   [
+    "Funnel",
+    "Page"
+   ],
+   [
+    "Room",
+    "Page"
+   ]
+  ],
+  "USES_LIST": [
+   [
+    "Room",
+    "Audience"
+   ]
+  ],
+  "IDENTIFIES": [
+   [
+    "CampaignLabel",
+    "Product"
+   ]
+  ],
+  "PROMOTES": [
+   [
+    "Creative",
+    "Product"
+   ],
+   [
+    "EmailCampaign",
+    "Product"
+   ],
+   [
+    "Fulfillment",
+    "Product"
+   ],
+   [
+    "Journey",
+    "Product"
+   ],
+   [
+    "PushCampaign",
+    "Product"
+   ],
+   [
+    "SMSCampaign",
+    "Product"
+   ],
+   [
+    "Webinar",
+    "Product"
+   ]
+  ],
+  "TARGETS": [
+   [
+    "EmailCampaign",
+    "Audience"
+   ],
+   [
+    "PushCampaign",
+    "Audience"
+   ],
+   [
+    "SMSCampaign",
+    "Audience"
+   ],
+   [
+    "Webinar",
+    "Audience"
+   ]
+  ],
+  "EXCLUDES": [
+   [
+    "EmailCampaign",
+    "Audience"
+   ],
+   [
+    "PushCampaign",
+    "Audience"
+   ],
+   [
+    "SMSCampaign",
+    "Audience"
+   ],
+   [
+    "Webinar",
+    "Audience"
+   ]
+  ],
+  "HAS_LABEL": [
+   [
+    "EmailCampaign",
+    "CampaignLabel"
+   ],
+   [
+    "PushCampaign",
+    "CampaignLabel"
+   ],
+   [
+    "SMSCampaign",
+    "CampaignLabel"
+   ]
+  ],
+  "ABOUT": [
+   [
+    "EmailCampaign",
+    "Webinar"
+   ],
+   [
+    "PushCampaign",
+    "Webinar"
+   ],
+   [
+    "SMSCampaign",
+    "Webinar"
+   ]
+  ],
+  "PART_OF": [
+   [
+    "Journey",
+    "Project"
+   ]
+  ],
+  "IN_ROOM": [
+   [
+    "Webinar",
+    "Room"
+   ]
+  ],
+  "PURCHASED": [
+   [
+    "Customer",
+    "Sale"
+   ]
+  ],
+  "OF_PRODUCT": [
+   [
+    "Sale",
+    "Product"
+   ]
+  ],
+  "CREDITED_TO": [
+   [
+    "Sale",
+    "Webinar"
+   ]
+  ],
+  "FOR_OFFER": [
+   [
+    "Sale",
+    "Offer"
+   ]
+  ],
+  "ON_PLAN": [
+   [
+    "Sale",
+    "Plan"
+   ]
+  ],
+  "VIA": [
+   [
+    "Sale",
+    "Channel"
+   ]
+  ],
+  "FOLLOWED": [
+   [
+    "Sale",
+    "Journey"
+   ]
+  ],
+  "ATTRIBUTED_TO": [
+   [
+    "Sale",
+    "Presenter"
+   ]
+  ],
+  "IN_MONTH": [
+   [
+    "MonthlyRevenue",
+    "Month"
+   ],
+   [
+    "Performance",
+    "Month"
+   ],
+   [
+    "ReportedRevenue",
+    "Month"
+   ],
+   [
+    "Sale",
+    "Month"
+   ],
+   [
+    "Spend",
+    "Month"
+   ]
+  ],
+  "FOR_SESSION": [
+   [
+    "ReportedRevenue",
+    "Webinar"
+   ]
+  ],
+  "FOR_PRODUCT": [
+   [
+    "MonthlyRevenue",
+    "Product"
+   ],
+   [
+    "Performance",
+    "Product"
+   ],
+   [
+    "ReportedRevenue",
+    "Product"
+   ],
+   [
+    "Spend",
+    "Product"
+   ]
+  ],
+  "ROLLS_UP_TO": [
+   [
+    "ReportedRevenue",
+    "MonthlyRevenue"
+   ]
+  ],
+  "LINKS_TO": [
+   [
+    "Page",
+    "Offer"
+   ]
+  ],
+  "REQUESTS": [
+   [
+    "FeatureRequest",
+    "Capability"
+   ]
+  ],
+  "CHANGES": [
+   [
+    "Change",
+    "Control"
+   ]
+  ],
+  "REPORTS": [
+   [
+    "Priority",
+    "Issue"
+   ]
+  ],
+  "COVERS": [
+   [
+    "Article",
+    "Ticker"
+   ],
+   [
+    "Article",
+    "Topic"
+   ]
+  ],
+  "PITCHES": [
+   [
+    "Targeting",
+    "Product"
+   ]
+  ],
+  "BASED_ON": [
+   [
+    "Targeting",
+    "Product"
+   ]
+  ],
+  "AFFECTS": [
+   [
+    "Capability",
+    "Audience"
+   ],
+   [
+    "Capability",
+    "Product"
+   ],
+   [
+    "Capability",
+    "Tool"
+   ],
+   [
+    "Control",
+    "Audience"
+   ],
+   [
+    "Control",
+    "Product"
+   ],
+   [
+    "Control",
+    "Tool"
+   ],
+   [
+    "Responsibility",
+    "Audience"
+   ],
+   [
+    "Responsibility",
+    "Product"
+   ],
+   [
+    "Responsibility",
+    "Tool"
+   ],
+   [
+    "Risk",
+    "Department"
+   ]
+  ],
+  "OWNED_BY": [
+   [
+    "Priority",
+    "Position"
+   ],
+   [
+    "Risk",
+    "Position"
+   ]
+  ],
+  "BUILT_AT": [
+   [
+    "Product",
+    "Plant"
+   ]
+  ],
+  "IN_REGION": [
+   [
+    "KPI",
+    "Region"
+   ],
+   [
+    "Plant",
+    "Region"
+   ],
+   [
+    "Product",
+    "Region"
+   ]
+  ],
+  "FOR_UNIT": [
+   [
+    "KPI",
+    "BusinessUnit"
+   ]
+  ],
+  "ASSIGNED": [
+   [
+    "Employee",
+    "Responsibility"
+   ]
+  ],
+  "USES": [
+   [
+    "Capability",
+    "Tool"
+   ],
+   [
+    "Control",
+    "Tool"
+   ],
+   [
+    "Employee",
+    "Tool"
+   ]
+  ],
+  "MENTIONS": [
+   [
+    "Document",
+    "Audience"
+   ],
+   [
+    "Document",
+    "Capability"
+   ],
+   [
+    "Document",
+    "Control"
+   ],
+   [
+    "Document",
+    "Employee"
+   ],
+   [
+    "Document",
+    "Issue"
+   ],
+   [
+    "Document",
+    "Product"
+   ],
+   [
+    "Document",
+    "Responsibility"
+   ],
+   [
+    "Document",
+    "Tool"
+   ],
+   [
+    "Document",
+    "Topic"
+   ]
+  ]
+ },
+ "embedded_labels": [
+  "Audience",
+  "Brand",
+  "BusinessUnit",
+  "CampaignLabel",
+  "Capability",
+  "Change",
+  "Channel",
+  "Control",
+  "Department",
+  "Document",
+  "Employee",
+  "FeatureRequest",
+  "Funnel",
+  "Issue",
+  "Journey",
+  "Offer",
+  "Page",
+  "Plan",
+  "Plant",
+  "Position",
+  "Presenter",
+  "Priority",
+  "Product",
+  "Project",
+  "Region",
+  "Responsibility",
+  "Risk",
+  "Room",
+  "Ticker",
+  "Tool",
+  "Topic",
+  "Worksheet"
+ ],
+ "patterns": {
+  "roles": "(e:Employee)-[:RESPONSIBLE_FOR|ASSIGNED]->(r:Responsibility)",
+  "journeys": "(e:Employee)-[:OWNS]->(j:Journey)-[:PROMOTES]->(p:Product)",
+  "journey_projects": "(e:Employee)-[:OWNS]->(j:Journey)-[:PART_OF]->(p:Project)",
+  "rooms": "(p:Product)-[:HAS_ROOM]->(r:Room)-[:USES_FUNNEL]->(f:Funnel)",
+  "pages": "(p:Product)-[:HAS_ROOM]->(r:Room)-[:USES_PAGE]->(f:Page)",
+  "sales": "(e:Employee)-[:SELLS]->(s:Sale)-[:OF_PRODUCT]->(p:Product)",
+  "buyers": "(c:Customer)-[:PURCHASED]->(s:Sale)-[:OF_PRODUCT]->(p:Product)",
+  "plans": "(c:Customer)-[:PURCHASED]->(s:Sale)-[:ON_PLAN]->(p:Plan)",
+  "customers": "(c:Customer)-[:PURCHASED]->(s:Sale)-[:CREDITED_TO]->(w:Webinar)<-[:REPORTED_FOR]-(t:Presenter)",
+  "presenters": "(t:Presenter)-[:REPORTED_FOR]->(w:Webinar)-[:PROMOTES]->(p:Product)",
+  "reported": "(e:Employee)-[:SELLS]->(s:Sale)-[:CREDITED_TO]->(w:Webinar)<-[:FOR_SESSION]-(f:ReportedRevenue)-[:ROLLS_UP_TO]->(m:MonthlyRevenue)",
+  "moderators": "(e:Employee)-[:MODERATES]->(w:Webinar)-[:PROMOTES]->(p:Product)",
+  "staff_and_host": "(e:Employee)-[:MODERATES]->(w:Webinar)<-[:SCHEDULED_FOR]-(t:Presenter)",
+  "copies": "(e:Employee)-[:WRITES_COPY_FOR]->(c:Creative)-[:PROMOTES]->(p:Product)",
+  "decks": "(e:Employee)-[:WRITES_DECK_FOR]->(w:Webinar)-[:PROMOTES]->(p:Product)",
+  "sms_session": "(c:SMSCampaign)-[:ABOUT]->(w:Webinar)<-[:REPORTED_FOR]-(t:Presenter)",
+  "sms_sales": "(c:SMSCampaign)-[:ABOUT]->(w:Webinar)<-[:CREDITED_TO]-(s:Sale)<-[:SELLS]-(e:Employee)",
+  "targets": "(p:Product)<-[:PITCHES]-(t:Targeting)-[:BASED_ON]->(b:Product)",
+  "fulfillment": "(t:Presenter)-[:MENTORS]->(w:Fulfillment)-[:PROMOTES]->(p:Product)",
+  "developers": "(e:Employee)-[:SUPPORTS]->(a:DatabaseAsset)",
+  "features": "(f:FeatureRequest)-[:REQUESTS]->(c:Capability)",
+  "changes": "(c:Change)-[:CHANGES]->(t:Control)",
+  "issues": "(o:Position)<-[:OWNED_BY]-(p:Priority)-[:REPORTS]->(i:Issue)",
+  "risk": "(o:Position)<-[:OWNED_BY]-(r:Risk)-[:AFFECTS]->(d:Department)",
+  "plants": "(p:Product)-[:BUILT_AT]->(t:Plant)-[:IN_REGION]->(r:Region)",
+  "kpis": "(u:BusinessUnit)<-[:FOR_UNIT]-(k:KPI)-[:IN_REGION]->(r:Region)",
+  "articles": "(a:Article)-[:COVERS]->(t)",
+  "documents": "(d:Document)-[:MENTIONS]->(m)",
+  "pdf_roles": "(d:Document)-[:MENTIONS]->(e:Employee)-[:ASSIGNED]->(r:Responsibility)",
+  "campaign_roles": "(r:Responsibility)<-[:RESPONSIBLE_FOR]-(e:Employee)-[:BROADCASTS]->(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "Emailteam": "(e:Employee)-[:MANAGES|BROADCASTS]->(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "Emailmanager": "(e:Employee)-[:MANAGES]->(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "Emailbroadcast": "(e:Employee)-[:BROADCASTS]->(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "Emailaudience": "(a:Audience)<-[:TARGETS]-(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "Emailexcluded": "(a:Audience)<-[:EXCLUDES]-(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "Emailall": "(c:EmailCampaign)-[:PROMOTES]->(p:Product)",
+  "SMSteam": "(e:Employee)-[:MANAGES|BROADCASTS]->(c:SMSCampaign)-[:PROMOTES]->(p:Product)",
+  "SMSmanager": "(e:Employee)-[:MANAGES]->(c:SMSCampaign)-[:PROMOTES]->(p:Product)",
+  "SMSbroadcast": "(e:Employee)-[:BROADCASTS]->(c:SMSCampaign)-[:PROMOTES]->(p:Product)",
+  "SMSaudience": "(a:Audience)<-[:TARGETS]-(c:SMSCampaign)-[:PROMOTES]->(p:Product)",
+  "SMSexcluded": "(a:Audience)<-[:EXCLUDES]-(c:SMSCampaign)-[:PROMOTES]->(p:Product)",
+  "SMSall": "(c:SMSCampaign)-[:PROMOTES]->(p:Product)",
+  "Pushteam": "(e:Employee)-[:MANAGES|BROADCASTS]->(c:PushCampaign)-[:PROMOTES]->(p:Product)",
+  "Pushmanager": "(e:Employee)-[:MANAGES]->(c:PushCampaign)-[:PROMOTES]->(p:Product)",
+  "Pushbroadcast": "(e:Employee)-[:BROADCASTS]->(c:PushCampaign)-[:PROMOTES]->(p:Product)",
+  "Pushaudience": "(a:Audience)<-[:TARGETS]-(c:PushCampaign)-[:PROMOTES]->(p:Product)",
+  "Pushexcluded": "(a:Audience)<-[:EXCLUDES]-(c:PushCampaign)-[:PROMOTES]->(p:Product)",
+  "Pushall": "(c:PushCampaign)-[:PROMOTES]->(p:Product)"
+ }
+}

@@ -1,0 +1,9 @@
+# Allow-list: only what the image build needs enters the build context, so .env can never leak into a layer.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+!docker/
+**/__pycache__
+**/*.py[cod]
